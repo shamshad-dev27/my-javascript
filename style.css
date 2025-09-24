@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+    padding: 10px;
+   background-color: aliceblue;
+}
+a {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: black;
+  font-size: medium;
+  text-decoration: none;
+}
+.buttom{
+padding: 50px;
+background-color: aquamarine;
+border: 2px solid black;
+border-radius: 10px;
+margin: 10px;
+}
+.box{
+   margin-left: 500px;
+}
+h1{
+padding: 50px 20px;
+}
+h2{
+padding: 50px 20px;
+}
+
+#gray{
+    background-color: gray;
+}
+#white{
+    background-color:white;
+}
+#blue{
+    background-color: blue;
+}
+#yellow{
+    background-color: yellow;
+}
